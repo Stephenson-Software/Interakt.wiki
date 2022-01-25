@@ -1,7 +1,7 @@
 ## Steps
 1. Clone the project
 2. Go to File -> Project Structure -> Modules
-3. Add the JARs as dependencies
+3. Add the JARs in the "dependencies" folder as dependencies to the project
 4. Run the main method in Interakt.java
 
 ### Reference Pictures
